@@ -1,0 +1,250 @@
+{
+  "name": "Landing",
+  "created_at": "2024-03-15T15:03:35.848Z",
+  "published_at": "2024-11-22T16:00:28.510Z",
+  "updated_at": "2024-11-22T16:00:28.521Z",
+  "id": 4690191,
+  "uuid": "f6dcb516-cdfc-4762-9a8a-124f4a672715",
+  "content": {
+    "seo": [],
+    "_uid": "ddd56697-688d-4e9d-b027-027446036042",
+    "body": [
+      {
+        "_uid": "f725e560-4141-436a-b382-6bb5c5559ad1",
+        "image": {
+          "id": 516104,
+          "alt": "",
+          "name": "",
+          "focus": "",
+          "title": "",
+          "source": "",
+          "filename": "/images/landing/body/516104.png",
+          "copyright": "",
+          "fieldtype": "asset",
+          "meta_data": {},
+          "is_private": false,
+          "is_external_url": false
+        },
+        "video": {
+          "id": null,
+          "alt": null,
+          "name": "",
+          "focus": null,
+          "title": null,
+          "source": null,
+          "filename": "",
+          "copyright": null,
+          "fieldtype": "asset",
+          "meta_data": {}
+        },
+        "component": "media"
+      },
+      {
+        "_uid": "3f467130-b1d2-42e9-88c1-00d458c58cd0",
+        "body": {
+          "type": "doc",
+          "content": [
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Studio Freight is an independent creative studio built on principle.",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "text": "Independent",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "We rise to the level of the limits we accept. At the heart of Studio Freight is independent thinking, we are owned by ourselves and collaborate with those willing to choose and create the realities they want to live in. There are no rules, only consequences.",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "text": "Creative Studio",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "Studio Freight is a creative business, practice, and project. We build brands and experiences. We incubate products and experiments. We invest in companies and people. Our pursuits vary widely, but the approach remains — a great creative practice is the known path to great unknowns.",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "attrs": {
+                "level": 2
+              },
+              "content": [
+                {
+                  "text": "Built on principle",
+                  "type": "text"
+                }
+              ]
+            },
+            {
+              "type": "paragraph",
+              "content": [
+                {
+                  "text": "If we don’t decide how we build, others will. For our team and clients, our principles lead us to choose the right partners, avoid the traps of soft thinking, shake the malaise of hard moments, filter great opportunities from great temptations, honor both performance and artistry, and make work we’re all damn proud of.",
+                  "type": "text"
+                }
+              ]
+            }
+          ]
+        },
+        "component": "content"
+      }
+    ],
+    "media": [
+      {
+        "_uid": "3d649075-7dde-4452-83c2-4dbf60dc4a9a",
+        "image": {
+          "id": 516104,
+          "alt": "",
+          "name": "",
+          "focus": "",
+          "title": "",
+          "source": "",
+          "filename": "/images/landing/media/516104.png",
+          "copyright": "",
+          "fieldtype": "asset",
+          "meta_data": {},
+          "is_external_url": false
+        },
+        "video": {
+          "id": null,
+          "alt": null,
+          "name": "",
+          "focus": null,
+          "title": null,
+          "source": null,
+          "filename": "",
+          "copyright": null,
+          "fieldtype": "asset",
+          "meta_data": {}
+        },
+        "component": "media"
+      }
+    ],
+    "content": {
+      "type": "doc",
+      "content": [
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Studio Freight is an independent creative studio built on principle.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Independent",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "We rise to the level of the limits we accept. At the heart of Studio Freight is independent thinking, we are owned by ourselves and collaborate with those willing to choose and create the realities they want to live in. There are no rules, only consequences.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Creative Studio",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "Studio Freight is a creative business, practice, and project. We build brands and experiences. We incubate products and experiments. We invest in companies and people. Our pursuits vary widely, but the approach remains — a great creative practice is the known path to great unknowns.",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "heading",
+          "attrs": {
+            "level": 2
+          },
+          "content": [
+            {
+              "text": "Built on principle",
+              "type": "text"
+            }
+          ]
+        },
+        {
+          "type": "paragraph",
+          "content": [
+            {
+              "text": "If we don’t decide how we build, others will. For our team and clients, our principles lead us to choose the right partners, avoid the traps of soft thinking, shake the malaise of hard moments, filter great opportunities from great temptations, honor both performance and artistry, and make work we’re all damn proud of.",
+              "type": "text"
+            }
+          ]
+        }
+      ]
+    },
+    "component": "page"
+  },
+  "slug": "landing",
+  "full_slug": "landing",
+  "sort_by_date": null,
+  "position": -10,
+  "tag_list": [],
+  "is_startpage": false,
+  "parent_id": null,
+  "meta_data": null,
+  "group_id": "a15ba5e7-102e-406b-9e31-d402528d1417",
+  "first_published_at": "2024-03-15T15:05:11.792Z",
+  "release_id": null,
+  "lang": "default",
+  "path": "/",
+  "alternates": [],
+  "default_full_slug": null,
+  "translated_slugs": null
+}

@@ -1,0 +1,91 @@
+@use 'reset' as *;
+@use 'fonts' as *;
+@use 'colors' as *;
+@use 'easings' as *;
+@use 'functions' as *;
+@use 'layout' as *;
+@use 'spacers' as *;
+@use 'utils' as *;
+@use 'font-style' as *;
+@use 'themes' as *;
+@use 'scroll' as *;
+@use 'layers' as *;
+@use 'transitions' as *;
+
+body {
+    --header-height: #{figmaSize(66px)};
+
+    margin: 0;
+
+    -webkit-tap-highlight-color: transparent;
+    -webkit-text-size-adjust: 100%;
+    -webkit-font-smoothing: antialiased !important;
+    text-rendering: optimizeLegibility !important;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+
+    &:hover {
+        text-decoration: underline;
+    }
+}
+
+// Type
+.h1,
+h1 {
+    @include h1;
+}
+.h2,
+h2 {
+    @include h2;
+}
+.h3,
+h3,
+h4,
+h5 {
+    @include h3;
+}
+.p,
+body,
+p,
+a,
+button,
+input {
+    @include p;
+}
+
+// Generic animations
+@keyframes blink {
+    5% {
+        opacity: 0;
+    }
+    40% {
+        opacity: 0;
+    }
+    60% {
+        opacity: 1;
+    }
+    95% {
+        opacity: 1;
+    }
+}
+@keyframes fade {
+    from {
+        opacity: 0;
+    }
+    to {
+        opacity: 1;
+    }
+}
+@keyframes fadeup {
+    from {
+        transform: translateY(10px);
+        opacity: 0;
+    }
+    to {
+        transform: none;
+        opacity: 1;
+    }
+}

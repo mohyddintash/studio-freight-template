@@ -1,0 +1,67 @@
+{
+  "name": "Config",
+  "created_at": "2024-03-15T15:00:03.461Z",
+  "published_at": "2025-01-22T19:02:21.422Z",
+  "updated_at": "2025-01-22T19:02:21.435Z",
+  "id": 4690188,
+  "uuid": "ddea5b1e-be72-4ee8-a9d1-ba24e2d15e4c",
+  "content": {
+    "seo": [
+      {
+        "_uid": "6f1cbe36-8925-4258-9640-bbd83375d360",
+        "title": "Studio Freight",
+        "og_image": {
+          "id": 516104,
+          "alt": "",
+          "name": "",
+          "focus": "",
+          "title": "",
+          "source": "",
+          "filename": "/images/global/seo/516104.png",
+          "copyright": "",
+          "fieldtype": "asset",
+          "meta_data": {},
+          "is_private": false,
+          "is_external_url": false
+        },
+        "component": "seo",
+        "description": "The Studio Freight x Storyblok starter kit."
+      }
+    ],
+    "_uid": "f35f452e-0e13-41df-a469-573c4ad9a08a",
+    "test": "",
+    "component": "global",
+    "footer_menu": [],
+    "header_menu": [
+      {
+        "url": {
+          "id": "",
+          "url": "https://studiofreight.com",
+          "target": "_blank",
+          "linktype": "url",
+          "fieldtype": "multilink",
+          "cached_url": "https://studiofreight.com"
+        },
+        "_uid": "7943c629-7865-43ac-9243-56d47a7ee035",
+        "text": "Studio Freight",
+        "component": "link"
+      }
+    ]
+  },
+  "slug": "global",
+  "full_slug": "global",
+  "sort_by_date": null,
+  "position": 0,
+  "tag_list": [],
+  "is_startpage": false,
+  "parent_id": null,
+  "meta_data": null,
+  "group_id": "fddc9f3b-9aac-4405-a802-93b52cad8556",
+  "first_published_at": "2024-03-15T15:03:15.400Z",
+  "release_id": null,
+  "lang": "default",
+  "path": "/",
+  "alternates": [],
+  "default_full_slug": null,
+  "translated_slugs": null
+}

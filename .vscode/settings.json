@@ -1,0 +1,9 @@
+{
+    "files.watcherExclude": {
+        "**/node_modules/**": true,
+        "**/dist/**": true,
+        "**/.output/**": true,
+        "**/.vercel/**": true,
+        "**/.nuxt/**": true
+    }
+}
