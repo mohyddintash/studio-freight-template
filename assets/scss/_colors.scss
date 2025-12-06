@@ -1,0 +1,7 @@
+@use 'sass:color';
+
+:root {
+    @each $name, $color in getColors() {
+        --#{$name}: #{$color};
+    }
+}

@@ -1,0 +1,15 @@
+// z-index
+.site-orchestra {
+    z-index: 70;
+}
+#theatrejs-studio-root,
+.stats,
+.grid-debug {
+    z-index: 60 !important;
+}
+.site-header {
+    z-index: 50;
+}
+.site-footer {
+    z-index: 30;
+}
