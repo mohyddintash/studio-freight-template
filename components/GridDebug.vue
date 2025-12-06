@@ -1,0 +1,55 @@
+<template>
+    <div v-if="state" class="grid-debug">
+        <div class="columns layout-grid">
+            <div v-for="i in columns" />
+        </div>
+    </div>
+</template>
+
+<script setup>
+const state = useGridOn()
+const { isDesktop } = useBreakpoints()
+
+const columns = ref()
+
+onMounted(() => getColumns())
+
+const getColumns = () => {
+    if (!document) return
+    columns.value = parseInt(
+        getComputedStyle(document.documentElement).getPropertyValue(
+            '--layout-columns-count'
+        )
+    )
+}
+
+watch(isDesktop, getColumns)
+</script>
+
+<style lang="scss">
+.grid-debug {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100vh;
+    pointer-events: none;
+
+    .columns {
+        position: absolute;
+        inset: 0;
+        background-image: linear-gradient(
+            0deg,
+            rgba(0, 0, 0, 0.1) 50%,
+            rgba(247, 181, 68, 0.1) 50%
+        );
+        background-size: 8px 8px;
+
+        div {
+            background: pink;
+            opacity: 0.3;
+            height: 100vh;
+        }
+    }
+}
+</style>

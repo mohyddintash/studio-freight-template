@@ -1,0 +1,48 @@
+@use 'functions' as *;
+
+@mixin size-font($ms, $ds) {
+    font-size: mobile-vw($ms);
+
+    &.vh {
+        font-size: mobile-vh($ms);
+    }
+
+    @include desktop {
+        font-size: desktop-vw($ds);
+
+        &.vh {
+            font-size: desktop-vh($ds);
+        }
+    }
+}
+
+@mixin h1 {
+    font-family: var(--font-mono);
+    font-size: mobile-vw(44px);
+    line-height: 0.875;
+    text-transform: uppercase;
+    @include size-font(64px, 44px);
+}
+
+@mixin h2 {
+    font-family: var(--font-mono);
+    font-size: mobile-vw(32px);
+    line-height: 0.875;
+    text-transform: uppercase;
+    @include size-font(48px, 32px);
+}
+
+@mixin h3 {
+    font-family: var(--font-mono);
+    font-size: mobile-vw(24px);
+    line-height: 0.875;
+    text-transform: uppercase;
+    @include size-font(32px, 24px);
+}
+
+@mixin p {
+    font-family: var(--font-mono);
+    line-height: 1.167;
+    text-transform: uppercase;
+    @include size-font(12px, 12px);
+}
